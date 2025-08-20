@@ -2,7 +2,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 # Load dataset
-df = pd.read_csv("data/cac_2024.csv")
+df = pd.read_csv("datacac_2024.csv")
 
 # Calculate average CAC
 avg_cac = df["CAC"].mean()
@@ -20,5 +20,5 @@ plt.ylabel("CAC ($)")
 plt.xlabel("Quarter")
 plt.legend()
 plt.grid(True)
-plt.savefig("data/cac_trend.png")
+plt.savefig("datacac_trend.png")
 plt.show()
